@@ -18,3 +18,4 @@ function nonrepeatingchar(str){
 }
 
 console.log(nonrepeatingchar("aabbcde"))
+
