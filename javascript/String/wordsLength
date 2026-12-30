@@ -1,0 +1,22 @@
+class Solution{
+    countWord(s){
+        let size=s.length;
+        let numarr=[];
+        let str="";
+        for(let i=0;i<size;i++){
+            let ch=s[i];
+            if(ch>='a' && ch<='z'){
+                str+=ch;
+            }
+            else{
+                numarr.push(str.length);
+                str="";
+            }
+        }
+        numarr.push(str.length);
+        return numarr;
+    }    
+}
+
+let obj1= new Solution();
+console.log(obj1.countWord("the quick brown fox"));
